@@ -1,4 +1,4 @@
-# 复变自习室 · Complex Analysis Study Room
+# Complex Analysis Study Room
 
 [中文](#中文) · [English](#english) · [下载网页 / Download HTML](https://github.com/kuroko-714/complex-function/raw/HEAD/index.html)
 
